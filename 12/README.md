@@ -352,3 +352,27 @@ Le préprocesseur fournit quelques macros dont la valeur dépend du contexte. El
 | `__TIME__` | heure de la compilation |
 
 C'est ainsi que fonctionne `assert`, vue en semaine 10 : c'est une macro qui utilise `__FILE__` et `__LINE__` pour indiquer précisément quelle ligne a échoué.
+
+## Algorithmique sur les tableaux
+
+- Maximum 
+- Minimum 
+- Mean 
+- Normaliser 
+
+
+N=38 
+23 12 6 0 36 38  P 
+             6.0 M
+
+P = P / N * M
+P = P / N * (M - 1) + 1
+
+
+
+
+
+
+
+
+
