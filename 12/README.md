@@ -361,17 +361,6 @@ C'est ainsi que fonctionne `assert`, vue en semaine 10 : c'est une macro qui uti
 - Normaliser 
 
 
-N=38 
-23 12 6 0 36 38  P 
-             6.0 M
-
-P = P / N * M
-P = P / N * (M - 1) + 1
-
-
-
-
-
 
 
 
