@@ -22,7 +22,7 @@
   - [x] Embranchements (`if`, `switch`)
   - [x] Boucles (`while`, `do..while`, `for`)
   - [ ] Sauts (`break`, `continue`, `return`, `goto`)
-- [ ] Types de données
+- [x] Types de données
   - [x] Typage
   - [x] Stockage des données en mémoire
   - [x] Entiers naturels
@@ -31,7 +31,7 @@
   - [x] Caractères
     - [x] Table ASCII
   - [x] Chaînes de caractères
-  - [ ] Booléens
+  - [x] Booléens
 - [ ] Interaction utilisateur en mode console
   - [ ] Entrée standard
   - [x] Sortie standard
@@ -68,12 +68,12 @@
     - [ ] Fonctions trigonométriques
     - [ ] Exponentielle
     - [x] Logarithme
-  - [ ] `<string.h>`
-    - [ ] Comparaison de chaînes de caractères
-    - [ ] Concaténation de chaînes de caractères
-    - [ ] Copie de chaînes de caractères
+  - [x] `<string.h>`
+    - [x] Comparaison de chaînes de caractères
+    - [x] Concaténation de chaînes de caractères
+    - [x] Copie de chaînes de caractères
     - [x] Longueur d'une chaîne de caractères
-    - [ ] Recherche d'une sous-chaîne dans une chaîne de caractères
+    - [x] Recherche d'une sous-chaîne dans une chaîne de caractères
   - [ ] `<stdio.h>`
     - [x] `printf`
     - [x] `scanf`
